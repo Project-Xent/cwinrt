@@ -2757,7 +2757,7 @@ Windows.Management.Setup.IMachineProvisioningProgressReporterStatics 77682C17-5D
 Windows.Management.Update.IPreviewBuildsManager FA07DD61-7E4F-59F7-7C9F-DEF9051C5F62
 Windows.Management.Update.IPreviewBuildsManagerStatics 3E422887-B112-5A70-7DA1-97D78D32AA29
 Windows.Management.Update.IPreviewBuildsState A2F2903E-B223-5F63-7546-3E8EAC070A2E
-Windows.Management.Update.IWindowsSoftwareUpdate D8F19211-98FE-58DD-AF0F-470532AA3341
+Windows.Management.Update.IWindowsSoftwareUpdate 7BCD30BE-0A5E-540F-9BD8-B8B665980B8B
 Windows.Management.Update.IWindowsSoftwareUpdateActionInfo 2F6723B5-F704-5362-B600-D18808F3973E
 Windows.Management.Update.IWindowsSoftwareUpdateActionInfoFactory 5E83B58E-D982-5D93-A7CB-BF6C9B6EE5A6
 Windows.Management.Update.IWindowsSoftwareUpdateActionProgress 17DC15FD-75F2-522B-B555-359DA8DE5581
@@ -2768,14 +2768,14 @@ Windows.Management.Update.IWindowsSoftwareUpdateApprovalInfo 691E6B9E-80AF-5882-
 Windows.Management.Update.IWindowsSoftwareUpdateApprovalInfoFactory AB291C7C-D29F-5AC5-B447-0BFCABDC2CC3
 Windows.Management.Update.IWindowsSoftwareUpdateExecutionInfo 091AEA19-9128-5F24-AFC1-A62252DF55C0
 Windows.Management.Update.IWindowsSoftwareUpdateExecutionInfoFactory 88596F7E-B9EF-5583-8135-94D62ED66ED4
-Windows.Management.Update.IWindowsSoftwareUpdateFactory 28E7E01B-4225-52C8-BB51-C68F0B071BE5
+Windows.Management.Update.IWindowsSoftwareUpdateFactory 2A6E4E2D-3627-5943-B0AD-BF0B06CEAE4C
 Windows.Management.Update.IWindowsSoftwareUpdateLocalizationInfo ADC2DE4B-5966-5F9F-AE07-00D4A285D933
 Windows.Management.Update.IWindowsSoftwareUpdateLocalizationInfoFactory 76979B24-F5BD-5C8C-BDB7-A46187374AFF
 Windows.Management.Update.IWindowsSoftwareUpdateOptionalActionInfo 4AC035D0-E50E-5CCB-BFD8-A303562891D2
 Windows.Management.Update.IWindowsSoftwareUpdateOptionalActionInfoFactory 88D2FCC1-4791-51B6-B988-966EF93A180B
-Windows.Management.Update.IWindowsSoftwareUpdateOptionalInfo 78084A73-50C4-5C33-A751-7A121F5AAE70
-Windows.Management.Update.IWindowsSoftwareUpdateOptionalInfoFactory D837DEED-A5F2-5C89-8BEB-852D2897B2EF
-Windows.Management.Update.IWindowsSoftwareUpdateProvider 20B67F4A-E28E-5D20-9C00-BF249922EFBE
+Windows.Management.Update.IWindowsSoftwareUpdateOptionalInfo A755841C-ED10-5A3C-8526-3FC1FD969618
+Windows.Management.Update.IWindowsSoftwareUpdateOptionalInfoFactory BE28A884-5B20-5B8B-96A2-1C528C441ACD
+Windows.Management.Update.IWindowsSoftwareUpdateProvider B573A766-0C05-575A-A948-DA82A59E782B
 Windows.Management.Update.IWindowsSoftwareUpdateProviderActionResult AFD92B50-6BB9-54DE-BDDA-9DFB6CC17C16
 Windows.Management.Update.IWindowsSoftwareUpdateProviderActionResultFactory 0C002684-30C9-59E9-B53F-8846A85D2DC6
 Windows.Management.Update.IWindowsSoftwareUpdateProviderFactory FC0D5FC4-E15E-5116-B2ED-DB0A64997FFA
@@ -2800,7 +2800,7 @@ Windows.Management.Update.IWindowsUpdateAttentionRequiredReasonChangedEventArgs 
 Windows.Management.Update.IWindowsUpdateGetAdministratorResult BB39FFC4-2C42-5B1C-8995-343341C92C50
 Windows.Management.Update.IWindowsUpdateItem B222E44A-49B6-59BF-A033-EF617CD73A98
 Windows.Management.Update.IWindowsUpdateManager 5DD966C0-A71A-5602-BBD0-09A70E4573FA
-Windows.Management.Update.IWindowsUpdateManager2 564E7683-BD21-57A4-B17F-7BF6350F4C75
+Windows.Management.Update.IWindowsUpdateManager2 B8BA4965-423C-5E71-B89E-0B7940E7390F
 Windows.Management.Update.IWindowsUpdateManagerFactory 1B394DF8-DECB-5F44-B47C-6CCF3BCFDB37
 Windows.Management.Update.IWindowsUpdateManagerFactory2 BA08D663-D160-59B9-9898-97A186AD52EA
 Windows.Management.Update.IWindowsUpdateManagerScanOptions B7C30113-5E4B-59D8-99AD-F58D67B2AEFC
