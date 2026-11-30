@@ -2,9 +2,14 @@ set_project("cwinrt")
 set_version("0.4.0")
 set_languages("c23")
 set_warnings("all", "extra")
+local is_main = (os.projectdir() == os.scriptdir())
 -- Without this the "release" build carried no /O2, leaving the winmd parser /
 -- sig decoder unoptimized (full regen ~350s). Optimize for speed across targets.
-set_optimize("fastest")
+if is_main then
+    set_optimize("fastest")
+elseif is_mode("release") then
+    set_optimize("smallest")
+end
 
 if is_plat("windows") then
     add_defines("_CRT_SECURE_NO_WARNINGS", "UNICODE", "_UNICODE")
@@ -33,6 +38,9 @@ end
 -- by every target defined below.
 if is_plat("mingw") then
     add_cflags("-ffunction-sections", "-fdata-sections")
+    if is_mode("release") then
+        add_cflags("-fmerge-all-constants")
+    end
 elseif is_plat("windows") then
     add_cflags("/Gy", "/Gw")
 end
@@ -43,7 +51,6 @@ end
 -- generator, tests, samples and dev tasks below are gated on this so a consumer's
 -- `xmake build` doesn't compile cwinrt's whole conformance suite (link_all alone
 -- pulls in all 343 *.impl.c).
-local is_main = (os.projectdir() == os.scriptdir())
 
 add_includedirs("include")
 add_includedirs("gen")
