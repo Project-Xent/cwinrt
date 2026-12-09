@@ -16,7 +16,14 @@ if is_plat("windows") then
 end
 
 if is_plat("mingw") then
+    add_cflags("-Wno-unused-command-line-argument")
     add_cxflags("-Wno-logical-op-parentheses")
+    if os.getenv("XENT_SYSO") == "1" then
+        add_cflags("-fno-unwind-tables", "-fno-asynchronous-unwind-tables", { force = true })
+        if is_arch("arm64") then
+            add_cflags("-fno-jump-tables", "-Xclang", "-mcmodel=large", { force = true })
+        end
+    end
 elseif is_plat("windows") then
     add_cxflags("/wd4996")
 end
@@ -129,6 +136,9 @@ end
 -- All generated impl units (present after xmake gen-all-impl)
 target("cwinrt-bindings-all")
     set_kind("static")
+    if not is_main then
+        set_default(false)
+    end
     add_files("include/cwinrt/impl/*.impl.c")
     add_includedirs("include")
     add_deps("cwinrt-rt")
@@ -142,6 +152,9 @@ target("cwinrt-bindings-all")
 -- config is what propagates to dependents (xmake interface deps). See docs/INTEGRATION.md.
 target("cwinrt")
     set_kind("phony")
+    if not is_main then
+        set_default(false)
+    end
     add_deps("cwinrt-rt", "cwinrt-bindings-all")
     add_includedirs("include", {public = true})
     -- MSVC pulls uuid / IInspectable from its SDK automatically; mingw does not.
