@@ -1,5 +1,5 @@
 set_project("cwinrt")
-set_version("0.4.2")
+set_version("0.4.3")
 set_languages("c23")
 set_warnings("all", "extra")
 local is_main = (os.projectdir() == os.scriptdir())
